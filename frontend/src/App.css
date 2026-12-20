@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f5fb;
+    color: #263247;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 25px;
+}
+
+h1 {
+    color: #263b80;
+    margin-bottom: 8px;
+}
+
+.stats {
+    background: #263b80;
+    color: white;
+    padding: 18px;
+    border-radius: 10px;
+    margin: 25px 0;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd2df;
+    border-radius: 6px;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+button {
+    background: #344da0;
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 3px;
+}
+
+button:hover {
+    background: #203575;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 13px;
+    border-bottom: 1px solid #e1e5ed;
+    text-align: left;
+}
+
+th {
+    background: #e8ecf8;
+}
+
+@media (max-width: 700px) {
+    .container {
+        padding: 12px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
